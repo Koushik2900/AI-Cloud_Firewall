@@ -63,8 +63,8 @@
 ### Local Setup
 
 ```bash
-git clone https://github.com/Koushik2900/nebulashield.git
-cd nebulashield
+git clone https://github.com/Koushik2900/AI-Cloud_Firewall
+cd AI-Cloud_Firewall
 
 python3 -m venv venv
 source venv/bin/activate
