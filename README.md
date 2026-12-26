@@ -1,4 +1,4 @@
-# NebulaShield - Intelligent WAF with AI-Driven Threat Detection
+# Intelligent WAF with AI-Driven Threat Detection
 
 **Advanced Web Application Firewall combining heuristic analysis with LLM-based threat detection, deployed on AWS EC2 with Docker Compose.**
 
@@ -27,12 +27,12 @@
 ## Architecture
 
 ```
-┌──────────────┐         ┌──────────────────────────────────────┐         ┌────────────────┐
-│              │         │        AWS EC2 (Docker Compose)      │         │                │
-│   Client     │ ──────► │  ┌──────────────────────────────┐   │ ──────► │   Groq / LLM   │
-│  (Browser /  │         │  │     NebulaShield WAF API     │   │         │   API Backend   │
-│   Postman /  │         │  │         (Port 8080)          │   │         │                │
-│    curl)     │         │  │                              │   │         └────────────────┘
+┌──────────────┐         ┌──────────────────────────────────────┐        ┌───────────────┐
+│              │         │        AWS EC2 (Docker Compose)      │        │               │
+│   Client     │ ──────► │  ┌──────────────────────────────┐   │ ──────► │   Groq / LLM  │
+│  (Browser /  │         │  │            WAF API           │   │         │   API Backend │
+│   Postman /  │         │  │         (Port 8080)          │   │         │               │
+│    curl)     │         │  │                              │   │         └───────────────┘
 │              │         │  │  ┌─────────┐ ┌───────────┐   │   │
 └──────────────┘         │  │  │Heuristic│ │ ML Model  │   │   │
                          │  │  │ Engine  │ │Classifier │   │   │
